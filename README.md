@@ -2,6 +2,25 @@
 
 ### Goal: Use data returned from one api to make a request to another api and display the data returned
 
+## How It's Made:
+
+**Tech used:** HTML, CSS, JavaScript
+Using the fundamentals
+
+
+## Optimizations
+*(optional)*
+
+
+
+## Lessons Learned:
+Complex APIs are exponentially harder to work with.
+
+
+
+
+README structure partially used from alec-chernicki
+
 ### How to submit your code for review:
 
 - Fork and clone this repo
